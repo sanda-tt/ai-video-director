@@ -18,11 +18,29 @@ macOS / Linux
 git clone https://github.com/sanda-tt/ai-video-director.git ~/.agents/skills/ai-video-director
 ```
 
-在 Codex 中输入 `$ai-video-director`，然后附上创意、剧本或待修改的提示词。
+## Agent 快速使用
 
-## 使用示例
+已安装到 Codex 时，直接复制下面这段，并替换方括号里的内容。
 
-> $ai-video-director 把这段剧本拆成小云雀可独立生成的多镜头段。保留原台词，给出每镜时长，在角色看见关键证据时切到近景。
+```text
+$ai-video-director
+把下面的剧本拆成适合小云雀独立生成的多镜头段。保留原台词，标明每镜时长，每个生成段输出一个可直接复制的提示词块。
+
+剧本：[粘贴剧本或填写文件路径]
+```
+
+如果只有一句创意，也可以直接提交。已有片段需要修改时，贴上原提示词并写清要改的镜头。使用 Seedance 或其他平台时，把目标平台写进请求。有画幅、时长或必留台词要求时，也可以一并给出。
+
+### 让其他 Agent 从仓库读取
+
+将下面这段发给能够读取网页或本地仓库的 Agent。如果 Agent 无法打开 GitHub，请先克隆仓库，再将链接换成本地 `SKILL.md` 路径。
+
+```text
+请先读取 https://github.com/sanda-tt/ai-video-director/blob/main/SKILL.md，按其中的工作流程处理下方任务。根据任务读取 SKILL.md 链接的 references 文件。
+
+任务：把下方创意整理成 Seedance 的逐镜视频提示词，每个生成段独立成块。
+素材：[粘贴创意、剧本或原提示词]
+```
 
 ## 许可证
 
