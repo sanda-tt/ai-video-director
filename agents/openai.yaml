@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 短剧分镜导演"
+  short_description: "为短剧设计快节奏多镜头分段、台词卡点和反转运镜，输出独立生成稿"
+  default_prompt: "用 $ai-video-director 把这段短剧写成可独立生成的多镜头提示词，安排对白、反应和有戏剧目的的运镜。"
